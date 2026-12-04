@@ -1,16 +1,17 @@
 <!-- 顶部 · 海洋蓝渐变波浪横幅 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,50:134769,100:88C0D0&height=220&section=header&text=TQG0021&fontSize=72&fontColor=ffffff&animation=twinkling&desc=Independent%20Developer&descSize=20&descAlignY=68" alt="TQG0021" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,50:134769,100:88C0D0&height=200&section=header&text=TQG0021&fontSize=70&fontColor=ffffff&animation=twinkling&desc=Independent%20Developer&descSize=20&descAlignY=68" alt="TQG0021" width="100%" />
 
-<!-- Hero 卡片 · 玻璃拟态 + nord 蓝（明暗自适应） -->
+<!-- 动态横幅 · 贡献方格波浪点亮 + 流星 -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.gitlytics.dev/api/cards/readme-wave-hero/TQG0021.svg?variant=glass&theme=nord" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.gitlytics.dev/api/cards/readme-wave-hero/TQG0021.svg?variant=glass&theme=gitlytics-light" />
-    <img alt="TQG0021 Hero" src="https://api.gitlytics.dev/api/cards/readme-wave-hero/TQG0021.svg?variant=glass&theme=nord" width="100%" />
-  </picture>
+  <img src="https://gitshine.com/banner?title=TQG0021&subtitle=Independent%20Developer%20%C2%B7%20Coding%20%C2%B7%20Gaming&theme=nord" alt="banner" width="100%" />
 </p>
 
-<!-- 立体徽章 · 玻璃拟态 -->
+<!-- 终端打字机 -->
+<p align="center">
+  <img src="https://gitshine.com/typing?lines=Hi%2C+I%27m+TQG0021+%F0%9F%91%8B;%E7%83%AD%E7%88%B1%E7%BC%96%E7%A8%8B%E4%B8%8E%E6%B8%B8%E6%88%8F+%F0%9F%8E%AE;%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%E5%9C%A8%E8%B7%AF%E4%B8%8A+%F0%9F%9A%80;Building+things+with+code&theme=nord" alt="typing" />
+</p>
+
+<!-- 立体徽章 -->
 <p align="center">
   <img src="https://api.gitlytics.dev/api/badge/static.svg?label=focus&message=Independent%20Dev&color=blue&logo=github&variant=glass&theme=nord" alt="Focus" />
   <img src="https://api.gitlytics.dev/api/badge/static.svg?label=stack&message=Python%20%2B%20React&color=blue&logo=python&variant=glass&theme=nord" alt="Stack" />
@@ -21,16 +22,12 @@
 <p align="center">
   <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-2E3440?style=flat-square&logo=github&logoColor=88C0D0" alt="GitHub" /></a>
   <a href="https://github.com/TQG0021?tab=followers"><img src="https://img.shields.io/github/followers/TQG0021?style=flat-square&label=followers&logo=github&color=2E3440&logoColor=88C0D0" alt="followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=TQG0021&style=flat-square&color=88C0D0&label=views" alt="views" />
+  <img src="https://gitshine.com/views/TQG0021" alt="views" />
 </p>
 
 ---
 
 ## About Me
-
-<table>
-<tr>
-<td>
 
 你好，我是 **TQG0021**。
 
@@ -38,65 +35,18 @@
 
 我们相信，通过构造优雅的层次结构，可以实现最大化的代码复用与可扩展性 —— 让世界变得更美好。
 
-</td>
-<td align="center" width="180">
-
-<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/icon.png" width="150" alt="icon" />
-
-</td>
-</tr>
-</table>
-
+<!-- 大插画 · 铺满整行 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=88C0D0&center=true&vCenter=true&width=620&lines=Hi%2C+I+am+TQG0021;%E7%83%AD%E7%88%B1%E7%BC%96%E7%A8%8B%E4%B8%8E%E6%B8%B8%E6%88%8F;%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%E5%9C%A8%E8%B7%AF%E4%B8%8A;Building+things+with+code" alt="typing" />
+  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/icon.png" alt="icon" width="100%" />
 </p>
 
 ---
 
 ## Tech Stack
 
-<p align="left">
-  <img src="https://api.gitlytics.dev/api/logos/python.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Python" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/java.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Java" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/csharp.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="C#" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/c.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="C" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="C++" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/go.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Go" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/rust.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Rust" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/php.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="PHP" width="56" />
-</p>
-
-<p align="left">
-  <img src="https://api.gitlytics.dev/api/logos/html5.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="HTML5" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/css3.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="CSS3" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="JavaScript" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/typescript.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="TypeScript" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/react.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="React" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/vuedotjs.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Vue" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/vite.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Vite" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/redux.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Redux" width="56" />
-</p>
-
-<p align="left">
-  <img src="https://api.gitlytics.dev/api/logos/express.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Express" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/django.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Django" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/flask.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Flask" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/spring.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Spring" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/mysql.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="MySQL" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/postgresql.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="PostgreSQL" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/mongodb.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="MongoDB" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/redis.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Redis" width="56" />
-</p>
-
-<p align="left">
-  <img src="https://api.gitlytics.dev/api/logos/docker.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Docker" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/kubernetes.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Kubernetes" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/aws.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="AWS" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/nginx.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Nginx" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/git.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Git" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/github.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="GitHub" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/linux.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Linux" width="56" />
-  <img src="https://api.gitlytics.dev/api/logos/webpack.svg?variant=glass&shape=squircle&theme=nord&v=2" alt="Webpack" width="56" />
+<!-- 发光技能图标 · 逐个弹出反光动画 -->
+<p align="center">
+  <img src="https://gitshine.com/skills?i=py,java,cs,c,cpp,js,ts,html,css,react,vue,node,mysql,postgres,redis,mongodb,docker,k8s,aws,nginx,git,github,linux,webpack,redux,vite,express,django,flask,spring&theme=nord" alt="skills" width="100%" />
 </p>
 
 <!-- 原项目的八张技术动图 -->
@@ -111,6 +61,11 @@
   <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vscode.webp" alt="VS Code" />
 </p>
 
+<!-- 大插画 · 火箭升空 -->
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/rocket.png" alt="rocket" width="60%" />
+</p>
+
 ---
 
 ## Currently Working On
@@ -120,40 +75,65 @@
 - 打磨独立开发技能，做自己的产品
 - 每天写代码，保持手感
 
+<!-- 大插画 · steven -->
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/steven.png" alt="steven" width="45%" />
+</p>
+
+---
+
+## My Year in 3D
+
+<!-- 3D 城市贡献图 · 每天一个方块，越活跃楼越高 -->
+<p align="center">
+  <img src="https://gitshine.com/card/TQG0021?layout=city&theme=nord" alt="3D city" width="100%" />
+</p>
+
+---
+
+## My Year as a Night Sky
+
+<!-- 夜空星图 · 每天一颗星，每月一个星座 -->
+<p align="center">
+  <img src="https://gitshine.com/card/TQG0021?layout=sky&theme=nord" alt="night sky" width="100%" />
+</p>
+
+---
+
+## Contribution Snake
+
+<!-- 贪吃蛇 · 免 GitHub Action 自动更新 -->
+<p align="center">
+  <img src="https://gitshine.com/card/TQG0021?layout=snake&theme=nord" alt="snake" width="100%" />
+</p>
+
+---
+
+## Year in Review
+
+<!-- 年度回顾 Wrapped -->
+<p align="center">
+  <img src="https://gitshine.com/card/TQG0021?layout=wrapped&theme=nord" alt="wrapped" width="100%" />
+</p>
+
 ---
 
 ## GitHub at a Glance
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://api.gitlytics.dev/api/cards/profile-card/TQG0021.svg?variant=glass&theme=nord" />
-        <source media="(prefers-color-scheme: light)" srcset="https://api.gitlytics.dev/api/cards/profile-card/TQG0021.svg?variant=glass&theme=gitlytics-light" />
-        <img src="https://api.gitlytics.dev/api/cards/profile-card/TQG0021.svg?variant=glass&theme=nord" alt="Profile Card" width="100%" />
-      </picture>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://api.gitlytics.dev/api/cards/contribution-streak/TQG0021.svg?variant=glass&theme=nord" />
-        <source media="(prefers-color-scheme: light)" srcset="https://api.gitlytics.dev/api/cards/contribution-streak/TQG0021.svg?variant=glass&theme=gitlytics-light" />
-        <img src="https://api.gitlytics.dev/api/cards/contribution-streak/TQG0021.svg?variant=glass&theme=nord" alt="Contribution Streak" width="100%" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<!-- 贪吃蛇贡献图 · 保留的个人灵魂 -->
+<!-- 半宽卡片两两并排 -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/profile-snake-contrib/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/profile-snake-contrib/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=compact&theme=nord" width="49%" alt="streak" /></a>
+  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=languages&theme=nord" width="49%" alt="languages" /></a>
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
+  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=week&theme=nord" width="49%" alt="week" /></a>
+  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=repos&theme=nord" width="49%" alt="repos" /></a>
+</p>
+
+<!-- GitHub 官方成就 -->
+<p align="center">
+  <img src="https://gitshine.com/card/TQG0021?layout=achievements&theme=nord" alt="achievements" width="100%" />
 </p>
 
 ---
@@ -162,6 +142,10 @@
 
 <p align="center">
   <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-2E3440?style=for-the-badge&logo=github&logoColor=88C0D0" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
 </p>
 
 <!-- 底部 · 蓝色渐变波浪 -->
