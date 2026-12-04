@@ -1,6 +1,3 @@
-<!-- Top · Tokyo Night gradient wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=TQG0021&fontSize=70&fontColor=ffffff&animation=twinkling&desc=Independent%20Developer&descSize=20&descAlignY=68" alt="TQG0021" width="100%" />
-
 <!-- Dynamic banner · contribution squares lighting up in a wave + shooting stars -->
 <p align="center">
   <img src="https://gitshine.com/banner?title=TQG0021&subtitle=Independent%20Developer%20%C2%B7%20Coding%20%C2%B7%20Gaming&theme=tokyonight" alt="banner" width="100%" />
@@ -146,6 +143,3 @@ I believe we can make the world a better place by constructing elegant hierarchi
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
 </p>
-
-<!-- Footer · Tokyo Night gradient wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=120&section=footer" alt="footer" width="100%" />
