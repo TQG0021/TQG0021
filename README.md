@@ -43,14 +43,25 @@ I believe elegant architecture compounds: build hierarchies that maximize reuse 
 
 ## AI Stack
 
-<!-- LLM products I build with · pop in one by one with a light sweep -->
+<!-- Daily drivers · brand colors + white logos -->
 <p align="center">
-  <img src="https://gitshine.com/skills?i=chatgpt,claude,gemini,grok,deepseek,mistral,perplexity,copilot&theme=tokyonight" alt="LLM products" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/chatgpt-badge.svg" alt="ChatGPT" height="28" />
+  <img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Grok-0f1419?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
+</p>
+
+<!-- Also in the toolkit · Tokyo Night base + ice blue logos -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Perplexity-1a1b26?style=for-the-badge&logo=perplexity&logoColor=7aa2f7" alt="Perplexity" />
+  <img src="https://img.shields.io/badge/Copilot-1a1b26?style=for-the-badge&logo=githubcopilot&logoColor=7aa2f7" alt="Copilot" />
+  <img src="https://img.shields.io/badge/Meta-1a1b26?style=for-the-badge&logo=meta&logoColor=7aa2f7" alt="Meta" />
+  <img src="https://img.shields.io/badge/Google-1a1b26?style=for-the-badge&logo=google&logoColor=7aa2f7" alt="Google" />
 </p>
 
 <p align="center">
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=daily%20drivers&message=ChatGPT%20%C2%B7%20Claude%20%C2%B7%20Gemini%20%C2%B7%20Grok&color=purple&logo=openai&variant=glass&theme=tokyonight" alt="Daily drivers" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=building&message=AI-native%20products&color=blue&logo=github&variant=glass&theme=tokyonight" alt="Building" />
+  <img src="https://img.shields.io/badge/daily%20drivers-ChatGPT%20%C2%B7%20Claude%20%C2%B7%20Gemini%20%C2%B7%20Grok-1a1b26?style=for-the-badge&logo=anthropic&logoColor=7aa2f7" alt="Daily drivers" />
+  <img src="https://img.shields.io/badge/building-AI--native%20products-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="Building" />
 </p>
 
 **The models I build with**
