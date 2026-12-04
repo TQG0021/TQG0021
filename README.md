@@ -43,23 +43,31 @@ I believe elegant architecture compounds: build hierarchies that maximize reuse 
 
 ## AI Stack
 
-<!-- AI tooling icons · pop in one by one with a light sweep -->
+<!-- LLM products I build with · pop in one by one with a light sweep -->
 <p align="center">
-  <img src="https://gitshine.com/skills?i=openai,anthropic,langchain,huggingface,ollama,pytorch,tensorflow,keras,sklearn,numpy,pandas,jupyter&theme=tokyonight" alt="AI stack" width="100%" />
+  <img src="https://gitshine.com/skills?i=chatgpt,claude,gemini,grok,deepseek,mistral,perplexity,copilot&theme=tokyonight" alt="LLM products" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LLMs&message=Agents%20%C2%B7%20RAG%20%C2%B7%20Fine-tuning&color=purple&logo=openai&variant=glass&theme=tokyonight" alt="LLM" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=daily%20drivers&message=ChatGPT%20%C2%B7%20Claude%20%C2%B7%20Gemini%20%C2%B7%20Grok&color=purple&logo=openai&variant=glass&theme=tokyonight" alt="Daily drivers" />
   <img src="https://api.gitlytics.dev/api/badge/static.svg?label=building&message=AI-native%20products&color=blue&logo=github&variant=glass&theme=tokyonight" alt="Building" />
 </p>
 
-**What I work with**
+**The models I build with**
 
-- **LLM applications** — prompt engineering, structured output, evaluation pipelines
-- **Agent systems** — tool use, multi-step reasoning, orchestration, human-in-the-loop
-- **RAG** — embeddings, vector search, chunking strategies, retrieval quality
-- **Model work** — fine-tuning, PyTorch / TensorFlow training loops, inference optimization
-- **Local AI** — running open models with Ollama, HuggingFace ecosystems
+- **ChatGPT** — reasoning, code generation, and fast iteration on product ideas
+- **Claude** — long-context work, careful code review, and complex refactoring
+- **Gemini** — multimodal input, large document analysis, and research workflows
+- **Grok** — real-time context and unfiltered technical exploration
+- **DeepSeek / Mistral / Perplexity** — open models for local runs, and search-grounded answers
+
+**What I build on top of them**
+
+- AI-native features shipped inside real products, not demos
+- Agent workflows that turn multi-step manual tasks into reliable automation
+- LLM APIs wired into full-stack apps: streaming, tool use, structured output
+- Prompt and context design that holds up in production
+- Evaluation habits: knowing when the model is wrong before users do
 
 ---
 
