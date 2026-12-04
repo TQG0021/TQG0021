@@ -1,75 +1,98 @@
+<!-- Greeting -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Hi%2C%20I%20am%20TQG0021;%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%20GitHub%20%E4%B8%BB%E9%A1%B5;%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%20%C2%B7%20%E7%83%AD%E7%88%B1%E7%BC%96%E7%A8%8B%E4%B8%8E%E6%B8%B8%E6%88%8F;%E6%89%8B%E5%86%99%E4%BB%A3%E7%A0%81%EF%BC%8C%E8%AE%A4%E7%9C%9F%E7%94%9F%E6%B4%BB" alt="typing-effect" />
+# Hey there! :wave::smiley:
 
+<!-- 贪吃蛇贡献图 · 保留的个人灵魂 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/profile-snake-contrib/github-contribution-grid-snake.svg" />
   <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
 </picture>
 
-<h1 align="center">Hi, I'm TQG0021</h1>
+</div>
 
-<p align="center">Independent Developer · 独立开发者</p>
+<!-- Introduction -->
+I'm **TQG0021**! A developer who loves **programming and gaming** :video_game:, passionate about **computer science and the internet** :earth_asia:. I'm learning and working hard to become an excellent **independent developer**. We're making the world a better place through constructing elegant hierarchies for maximum code reuse and extensibility. :sparkles:
 
-<p align="center">
-  <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="https://github.com/TQG0021?tab=followers"><img src="https://img.shields.io/github/followers/TQG0021?style=for-the-badge&label=followers&logo=github" alt="followers" /></a>
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :blush:</em>
+
+<!-- Your badges -->
+[![GitHub](https://img.shields.io/badge/-TQG0021-181717?style=flat&logo=GitHub&logoColor=white)](https://github.com/TQG0021)
+[![Followers](https://img.shields.io/github/followers/TQG0021?style=flat&label=followers&logo=GitHub)](https://github.com/TQG0021?tab=followers)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=000&style=flat)](https://www.linux.org/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html)
+
+<!-- Profile View Count -->
+![](https://komarev.com/ghpvc/?username=TQG0021&style=flat)
+
+<!-- Working GIF -->
+<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/rocket.png" alt="rocket" align="right" width="220" />
+
+### 💼  Things that I'm currently working on:
+* Learning and building with **full-stack web development** :computer:
+* Exploring **cloud-native** and **DevOps** — Docker, Kubernetes, AWS :cloud:
+* Building small projects and sharpening my skills as an independent developer :rocket:
+* 🔜
+
+### 🌱 Challenges that I'm currently challenging myself:
+Since there's always more to learn, I've set a few challenges to push myself further. :running:
+
+* Code :man_technologist: 3-4 hours a day with no distraction (one or two days off a week)
+* Read :newspaper: dev and UI articles daily
+* Work out :weight_lifting_man: 3 days in a row, then take a day off
+* Avoid spending too much time on entertainment :skull_and_crossbones:
+* Adapting a minimalism lifestyle :sparkles:
+* 🔜
+
+### Languages and Tools: <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
+<p> <!-- GitHub README Stats -->
+  <a href="https://github.com/TQG0021?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TQG0021&show_icons=true&theme=algolia&hide_border=true&include_all_commits=true&title_color=58A6FF&icon_color=3FB950&text_color=c9d1d9&bg_color=0D1117" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=TQG0021&show_icons=true&theme=algolia&hide_border=true&include_all_commits=true&title_color=0969DA&icon_color=1A7F37&text_color=1F2328&bg_color=FFFFFF" />
+      <img width="500" height="auto" align="right" alt="TQG0021's github stats" src="https://github-readme-stats.vercel.app/api?username=TQG0021&show_icons=true&theme=algolia&hide_border=true&include_all_commits=true&title_color=58A6FF&icon_color=3FB950&text_color=c9d1d9&bg_color=0D1117" />
+    </picture>
+  </a>
+ <!-- icons · devicon 统一图标包（jsDelivr CDN，全部验证可用） -->
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" title="C#"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"></code>
+<br>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB"></code>
+<br>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL"></code>
+<br>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx" title="Nginx"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" alt="Webpack" title="Webpack"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="Redux" title="Redux"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" alt="ESLint" title="ESLint"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS"></code>
+<br>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="VS Code" title="VS Code"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" alt="Vim" title="Vim"></code>
+<br>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-plain.svg" alt="IntelliJ" title="IntelliJ"></code>
+<code><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" alt="PyCharm" title="PyCharm"></code>
 </p>
 
-</div>
-
----
-
-## About Me
-
-<table>
-<tr>
-<td>
-
-<p>你好，我是 TQG0021。热爱编程与游戏，专注计算机科学与互联网技术，正在努力成为一名优秀的独立开发者。</p>
-<p>We're making the world a better place, through constructing elegant hierarchies for maximum code reuse and extensibility.</p>
-
-</td>
-<td align="center" width="180">
-
-<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/icon.png" width="150" alt="icon" />
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
-</picture>
-</div>
-
----
-
-## Tech Stack
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github,linux,mysql,vim,ps,pr,c,cpp,java,py,cs,idea,matlab,git,docker,k8s,aws,ts,js,react,vue,webpack,nginx&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github,linux,mysql,vim,ps,pr,c,cpp,java,py,cs,idea,matlab,git,docker,k8s,aws,ts,js,react,vue,webpack,nginx&theme=light" />
-  <img src="https://skillicons.dev/icons?i=github,linux,mysql,vim,ps,pr,c,cpp,java,py,cs,idea,matlab,git,docker,k8s,aws,ts,js,react,vue,webpack,nginx&theme=dark" alt="tech stack" />
-</picture>
-</div>
-
-<div align="center">
-<img src="https://img.shields.io/badge/Xiaomi-FF6900?logo=xiaomi&logoColor=fff&style=flat" alt="Xiaomi" />
-<img src="https://img.shields.io/badge/Acer-78BC27?logo=Acer&logoColor=fff&style=flat" alt="Acer" />
-<img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat" alt="Linux" />
-<img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=fff&style=flat" alt="Windows" />
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=flat" alt="VS Code" />
-<img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?logo=adobephotoshop&logoColor=fff&style=flat" alt="Photoshop" />
-<img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff&style=flat" alt="GitHub" />
-</div>
-
-<div align="center">
+<!-- 原项目的八张技术动图，全部保留 -->
+<p align="center">
 <img height="90" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/html.webp" alt="HTML" />
 <img height="90" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/cssgif.webp" alt="CSS" />
 <img height="90" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/js.webp" alt="JavaScript" />
@@ -78,39 +101,13 @@
 <img height="90" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vue.webp" alt="Vue" />
 <img height="90" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/github.webp" alt="GitHub" />
 <img height="90" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vscode.webp" alt="VS Code" />
-</div>
+</p>
 
----
+<h4 align="center"> Thanks for Visiting! :innocent:</h4>
 
-## GitHub at a Glance
+<!-- Credit -->
+### Credit to
+- [**GIPHY**](https://giphy.com/) for GIFs
+- [**JoykishanSharma**](https://github.com/JoykishanSharma) for the template layout inspiration
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TQG0021&show_icons=true&hide_border=true&include_all_commits=true&title_color=58A6FF&icon_color=3FB950&text_color=c9d1d9&bg_color=0D1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=TQG0021&show_icons=true&hide_border=true&include_all_commits=true&title_color=0969DA&icon_color=1A7F37&text_color=1F2328&bg_color=FFFFFF" />
-  <img src="https://github-readme-stats.vercel.app/api?username=TQG0021&show_icons=true&hide_border=true&include_all_commits=true&title_color=58A6FF&icon_color=3FB950&text_color=c9d1d9&bg_color=0D1117" width="48%" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TQG0021&layout=compact&hide_border=true&title_color=58A6FF&text_color=c9d1d9&bg_color=0D1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TQG0021&layout=compact&hide_border=true&title_color=0969DA&text_color=1F2328&bg_color=FFFFFF" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TQG0021&layout=compact&hide_border=true&title_color=58A6FF&text_color=c9d1d9&bg_color=0D1117" width="48%" alt="Top languages" />
-</picture>
-</div>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=TQG0021&theme=github-dark&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=TQG0021&theme=github-light&hide_border=true" />
-  <img src="https://streak-stats.demolab.com/?user=TQG0021&theme=github-dark&hide_border=true" alt="contribution streak" />
-</picture>
-</div>
-
----
-
-## Connect
-
-<div align="center">
-<a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<br />
-<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/rocket.png" width="90" alt="rocket" />
-</div>
+⭐️ From [TQG0021](https://github.com/TQG0021) :sparkling_heart:
