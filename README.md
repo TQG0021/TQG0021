@@ -26,8 +26,6 @@
 
 ## About Me
 
-<img src="https://cdn.jsdelivr.net/gh/alohe/avatars/png/3d_1.png" alt="illustration" align="right" width="200" />
-
 I'm **TQG0021** — an independent developer who builds software end to end, from first commit to shipped product.
 
 I work at the intersection of **full-stack engineering** and **applied AI**. Large language models, agents, retrieval-augmented systems, and the tooling around them are part of my daily stack — not something I read about.
@@ -44,11 +42,6 @@ I believe elegant architecture compounds: build hierarchies that maximize reuse 
 ---
 
 ## AI Stack
-
-<!-- AI illustration -->
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/alohe/avatars/png/3d_3.png" alt="AI illustration" width="22%" />
-</p>
 
 <!-- AI tooling icons · pop in one by one with a light sweep -->
 <p align="center">
