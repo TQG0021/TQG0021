@@ -1,49 +1,52 @@
-<!-- Dynamic banner · contribution squares lighting up in a wave + shooting stars -->
-<p align="center">
-  <img src="https://gitshine.com/banner?title=TQG0021&subtitle=Independent%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Full-Stack&theme=tokyonight" alt="banner" width="100%" />
-</p>
+<!-- ═══════════════════════════════════════════════ -->
+<!--  HERO · single visual anchor                        -->
+<!-- ═══════════════════════════════════════════════ -->
 
-<!-- Terminal typing effect -->
-<p align="center">
-  <img src="https://gitshine.com/typing?lines=Hi%2C+I%27m+TQG0021+%F0%9F%91%8B;Independent+developer+building+with+AI+%F0%9F%A4%96;Full-stack+%2B+AI+engineering+%2B+shipping+products+%F0%9F%9A%80;Turning+ideas+into+working+software&theme=tokyonight" alt="typing" />
-</p>
+<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/icon.png" alt="TQG0021" width="100%" />
 
-<!-- 3D badges -->
 <p align="center">
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=role&message=Independent%20Developer&color=purple&logo=github&variant=glass&theme=tokyonight" alt="Role" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=focus&message=AI%20Engineering&color=blue&logo=openai&variant=glass&theme=tokyonight" alt="Focus" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=stack&message=Python%20%2B%20TypeScript&color=blue&logo=python&variant=glass&theme=tokyonight" alt="Stack" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=loves&message=Gaming&color=purple&logo=steam&variant=glass&theme=tokyonight" alt="Loves Gaming" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=7AA2F7&center=true&vCenter=true&width=560&lines=independent+developer;full-stack+%2B+applied+AI;building+software+end+to+end;from+first+commit+to+shipped+product" alt="typing" />
 </p>
 
 <p align="center">
   <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-1a1b26?style=flat-square&logo=github&logoColor=7aa2f7" alt="GitHub" /></a>
-  <a href="https://github.com/TQG0021?tab=followers"><img src="https://img.shields.io/github/followers/TQG0021?style=flat-square&label=followers&logo=github&color=1a1b26&logoColor=7aa2f7" alt="followers" /></a>
   <img src="https://gitshine.com/views/TQG0021" alt="views" />
 </p>
 
 ---
 
-## About Me
+<!-- ═══════════════════════════════════════════════ -->
+<!--  01 · IDENTITY                                    -->
+<!-- ═══════════════════════════════════════════════ -->
 
-I'm **TQG0021** — an independent developer who builds software end to end, from first commit to shipped product.
+## `01` — Who I Am
 
-I work at the intersection of **full-stack engineering** and **applied AI**. Large language models, agents, retrieval-augmented systems, and the tooling around them are part of my daily stack — not something I read about.
+<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/steven.png" alt="portrait" align="right" width="230" />
 
-I believe elegant architecture compounds: build hierarchies that maximize reuse and extensibility, and the product gets easier to grow every month.
+I'm **TQG0021** — an independent developer who takes software from first commit to shipped product.
+
+My work sits where **full-stack engineering** meets **applied AI**. Large language models, agents, and retrieval systems are part of my daily stack, not something I read about.
+
+I believe elegant architecture compounds: build hierarchies that maximize reuse, and the product gets easier to grow every month.
 
 <br clear="right" />
 
-<!-- Large illustration · full width -->
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/icon.png" alt="icon" width="100%" />
-</p>
+```yaml
+# the short version
+role:     independent developer
+focus:    full-stack · applied AI · product
+approach: build → ship → iterate
+status:   always shipping
+```
 
 ---
 
-## AI Stack
+<!-- ═══════════════════════════════════════════════ -->
+<!--  02 · AI STACK                                    -->
+<!-- ═══════════════════════════════════════════════ -->
 
-<!-- Daily drivers · brand colors + white logos -->
+## `02` — Models I Build With
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/chatgpt-badge.svg" alt="ChatGPT" height="28" />
   <img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
@@ -51,7 +54,6 @@ I believe elegant architecture compounds: build hierarchies that maximize reuse 
   <img src="https://img.shields.io/badge/Grok-0f1419?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
 </p>
 
-<!-- Also in the toolkit · Tokyo Night base + ice blue logos -->
 <p align="center">
   <img src="https://img.shields.io/badge/Perplexity-1a1b26?style=for-the-badge&logo=perplexity&logoColor=7aa2f7" alt="Perplexity" />
   <img src="https://img.shields.io/badge/Copilot-1a1b26?style=for-the-badge&logo=githubcopilot&logoColor=7aa2f7" alt="Copilot" />
@@ -59,136 +61,144 @@ I believe elegant architecture compounds: build hierarchies that maximize reuse 
   <img src="https://img.shields.io/badge/Google-1a1b26?style=for-the-badge&logo=google&logoColor=7aa2f7" alt="Google" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/daily%20drivers-ChatGPT%20%C2%B7%20Claude%20%C2%B7%20Gemini%20%C2%B7%20Grok-1a1b26?style=for-the-badge&logo=anthropic&logoColor=7aa2f7" alt="Daily drivers" />
-  <img src="https://img.shields.io/badge/building-AI--native%20products-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="Building" />
-</p>
+<table>
+<tr><td width="50%" valign="top">
 
-**The models I build with**
+**How I use them**
 
-- **ChatGPT** — reasoning, code generation, and fast iteration on product ideas
-- **Claude** — long-context work, careful code review, and complex refactoring
-- **Gemini** — multimodal input, large document analysis, and research workflows
-- **Grok** — real-time context and unfiltered technical exploration
-- **DeepSeek / Mistral / Perplexity** — open models for local runs, and search-grounded answers
+| Model | For |
+|---|---|
+| **ChatGPT** | reasoning, fast iteration on product ideas |
+| **Claude** | long-context work, careful code review |
+| **Gemini** | multimodal input, document analysis |
+| **Grok** | real-time context, unfiltered exploration |
 
-**What I build on top of them**
+</td><td width="50%" valign="top">
 
-- AI-native features shipped inside real products, not demos
-- Agent workflows that turn multi-step manual tasks into reliable automation
-- LLM APIs wired into full-stack apps: streaming, tool use, structured output
-- Prompt and context design that holds up in production
-- Evaluation habits: knowing when the model is wrong before users do
+**What I build on top**
+
+- AI-native features inside real products
+- Agent workflows that replace manual steps
+- LLM APIs wired into full-stack apps
+- Prompt and context design that holds up
+- Evaluation habits that catch bad output early
+
+</td></tr>
+</table>
 
 ---
 
-## Tech Stack
+<!-- ═══════════════════════════════════════════════ -->
+<!--  03 · TECH STACK                                  -->
+<!-- ═══════════════════════════════════════════════ -->
 
-<!-- Glowing skill icons · pop in one by one with a light sweep -->
+## `03` — Tech Stack
+
 <p align="center">
   <img src="https://gitshine.com/skills?i=py,java,cs,c,cpp,js,ts,html,css,react,vue,node,mysql,postgres,redis,mongodb,docker,k8s,aws,nginx,git,github,linux,webpack,redux,vite,express,django,flask,spring&theme=tokyonight" alt="skills" width="100%" />
 </p>
 
-<!-- The eight original tech GIFs -->
 <p align="center">
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/html.webp" alt="HTML" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/cssgif.webp" alt="CSS" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/js.webp" alt="JavaScript" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/python.webp" alt="Python" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/react.webp" alt="React" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vue.webp" alt="Vue" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/github.webp" alt="GitHub" />
-  <img height="88" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vscode.webp" alt="VS Code" />
-</p>
-
-<!-- Large illustration · rocket launch -->
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/rocket.png" alt="rocket" width="60%" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/html.webp" alt="HTML" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/cssgif.webp" alt="CSS" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/js.webp" alt="JavaScript" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/python.webp" alt="Python" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/react.webp" alt="React" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vue.webp" alt="Vue" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/github.webp" alt="GitHub" />
+  <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vscode.webp" alt="VS Code" />
 </p>
 
 ---
 
-## Currently Working On
+<!-- ═══════════════════════════════════════════════ -->
+<!--  04 · NOW                                         -->
+<!-- ═══════════════════════════════════════════════ -->
 
-<img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/steven.png" alt="steven" align="right" width="240" />
+## `04` — Currently
 
-- AI-native web products: shipping LLM features that users actually rely on
-- Agent workflows: turning multi-step manual tasks into reliable automation
-- Full-stack development: taking ideas from zero to deployed
+> **Shipping** — AI-native web products with LLM features people actually rely on
+
+- Agent workflows turning multi-step manual tasks into reliable automation
+- Full-stack development: zero to deployed
 - Cloud-native and DevOps: Docker / Kubernetes / AWS
 - Writing code every day to keep my edge
 
-<br clear="right" />
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/rocket.png" alt="rocket" width="46%" />
+</p>
 
 ---
 
-## My Year in 3D
+<!-- ═══════════════════════════════════════════════ -->
+<!--  05 · PROOF                                       -->
+<!-- ═══════════════════════════════════════════════ -->
 
-<!-- 3D city contribution graph · one block per day, taller for more activity -->
+## `05` — The Numbers
+
 <p align="center">
   <img src="https://gitshine.com/card/TQG0021?layout=city&theme=tokyonight" alt="3D city" width="100%" />
 </p>
 
----
+<table>
+<tr>
+<td width="50%">
+  <img src="https://gitshine.com/card/TQG0021?layout=compact&theme=tokyonight" alt="streak" width="100%" />
+</td>
+<td width="50%">
+  <img src="https://gitshine.com/card/TQG0021?layout=languages&theme=tokyonight" alt="languages" width="100%" />
+</td>
+</tr>
+</table>
 
-## My Year as a Night Sky
-
-<!-- Night sky · one star per day, one constellation per month -->
 <p align="center">
   <img src="https://gitshine.com/card/TQG0021?layout=sky&theme=tokyonight" alt="night sky" width="100%" />
 </p>
 
----
+<details>
+<summary><b>More ways to look at it</b></summary>
 
-## Contribution Snake
+<br />
 
-<!-- Snake · auto-updates without a GitHub Action -->
+<table>
+<tr>
+<td width="50%">
+  <img src="https://gitshine.com/card/TQG0021?layout=week&theme=tokyonight" alt="week" width="100%" />
+</td>
+<td width="50%">
+  <img src="https://gitshine.com/card/TQG0021?layout=repos&theme=tokyonight" alt="repos" width="100%" />
+</td>
+</tr>
+</table>
+
 <p align="center">
   <img src="https://gitshine.com/card/TQG0021?layout=snake&theme=tokyonight" alt="snake" width="100%" />
 </p>
 
----
-
-## Year in Review
-
-<!-- Wrapped -->
 <p align="center">
   <img src="https://gitshine.com/card/TQG0021?layout=wrapped&theme=tokyonight" alt="wrapped" width="100%" />
 </p>
 
----
-
-## GitHub at a Glance
-
-<!-- Language rings -->
-<p align="center">
-  <img src="https://api.gitlytics.dev/api/cards/language-rings/TQG0021.svg?variant=glass&theme=tokyonight" alt="language rings" width="100%" />
-</p>
-
-<!-- Half-width cards paired side by side -->
-<p align="center">
-  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=compact&theme=tokyonight" width="49%" alt="streak" /></a>
-  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=languages&theme=tokyonight" width="49%" alt="languages" /></a>
-</p>
-
-<p align="center">
-  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=week&theme=tokyonight" width="49%" alt="week" /></a>
-  <a href="https://gitshine.com/stats/TQG0021"><img src="https://gitshine.com/card/TQG0021?layout=repos&theme=tokyonight" width="49%" alt="repos" /></a>
-</p>
-
-<!-- Official GitHub achievements -->
 <p align="center">
   <img src="https://gitshine.com/card/TQG0021?layout=achievements&theme=tokyonight" alt="achievements" width="100%" />
 </p>
 
+</details>
+
 ---
 
-## Connect
+<!-- ═══════════════════════════════════════════════ -->
+<!--  06 · CONNECT                                     -->
+<!-- ═══════════════════════════════════════════════ -->
+
+## `06` — Say Hello
 
 <p align="center">
-  <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub" /></a>
+  <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub" /></a>
 </p>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
 </p>
+
+<p align="center"><sub>built with curiosity · shipped with care</sub></p>
