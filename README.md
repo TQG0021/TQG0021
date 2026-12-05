@@ -5,11 +5,23 @@
 <img src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/icon.png" alt="TQG0021" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=7AA2F7&center=true&vCenter=true&width=560&lines=independent+developer;full-stack+%2B+applied+AI;building+software+end+to+end;from+first+commit+to+shipped+product" alt="typing" />
+  <img src="https://gitshine.com/banner?title=TQG0021&subtitle=Independent%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Full-Stack&theme=tokyonight" alt="banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/typing?lines=Hi%2C+I%27m+TQG0021+%F0%9F%91%8B;independent+developer+%2B+AI+builder+%F0%9F%A4%96;full-stack+%C2%B7+applied+AI+%C2%B7+shipping+%F0%9F%9A%80;from+first+commit+to+shipped+product&theme=tokyonight" alt="typing" />
+</p>
+
+<p align="center">
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=role&message=Independent%20Developer&color=purple&logo=github&variant=glass&theme=tokyonight" alt="Role" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=focus&message=AI%20Engineering&color=blue&logo=anthropic&variant=glass&theme=tokyonight" alt="Focus" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=stack&message=Python%20%2B%20TypeScript&color=blue&logo=python&variant=glass&theme=tokyonight" alt="Stack" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=loves&message=Gaming&color=purple&logo=steam&variant=glass&theme=tokyonight" alt="Loves Gaming" />
 </p>
 
 <p align="center">
   <a href="https://github.com/TQG0021"><img src="https://img.shields.io/badge/GitHub-TQG0021-1a1b26?style=flat-square&logo=github&logoColor=7aa2f7" alt="GitHub" /></a>
+  <a href="https://github.com/TQG0021?tab=followers"><img src="https://img.shields.io/github/followers/TQG0021?style=flat-square&label=followers&logo=github&color=1a1b26&logoColor=7aa2f7" alt="followers" /></a>
   <img src="https://gitshine.com/views/TQG0021" alt="views" />
 </p>
 
@@ -86,6 +98,37 @@ status:   always shipping
 </td></tr>
 </table>
 
+<p align="center">
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=daily%20drivers&message=ChatGPT%20%C2%B7%20Claude%20%C2%B7%20Gemini%20%C2%B7%20Grok&color=purple&logo=anthropic&variant=glass&theme=tokyonight" alt="Daily drivers" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=building&message=AI-native%20products&color=blue&logo=github&variant=glass&theme=tokyonight" alt="Building" />
+</p>
+
+<table>
+<tr><td width="50%" valign="top">
+
+**LLM applications**
+- prompt engineering, structured output, evaluation pipelines
+- streaming responses, tool use, function calling
+- context design that holds up in production
+
+**Agent systems**
+- multi-step reasoning, orchestration, human-in-the-loop
+- turning manual workflows into reliable automation
+
+</td><td width="50%" valign="top">
+
+**Retrieval (RAG)**
+- embeddings, vector search, chunking strategies
+- retrieval quality tuning, hallucination guards
+
+**Model work**
+- fine-tuning workflows, inference optimization
+- running open models locally with Ollama
+- HuggingFace ecosystem
+
+</td></tr>
+</table>
+
 ---
 
 <!-- ═══════════════════════════════════════════════ -->
@@ -155,10 +198,9 @@ status:   always shipping
   <img src="https://gitshine.com/card/TQG0021?layout=sky&theme=tokyonight" alt="night sky" width="100%" />
 </p>
 
-<details>
-<summary><b>More ways to look at it</b></summary>
-
-<br />
+<p align="center">
+  <img src="https://gitshine.com/card/TQG0021?layout=snake&theme=tokyonight" alt="snake" width="100%" />
+</p>
 
 <table>
 <tr>
@@ -172,10 +214,6 @@ status:   always shipping
 </table>
 
 <p align="center">
-  <img src="https://gitshine.com/card/TQG0021?layout=snake&theme=tokyonight" alt="snake" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://gitshine.com/card/TQG0021?layout=wrapped&theme=tokyonight" alt="wrapped" width="100%" />
 </p>
 
@@ -183,7 +221,9 @@ status:   always shipping
   <img src="https://gitshine.com/card/TQG0021?layout=achievements&theme=tokyonight" alt="achievements" width="100%" />
 </p>
 
-</details>
+<p align="center">
+  <img src="https://api.gitlytics.dev/api/cards/language-rings/TQG0021.svg?variant=glass&theme=tokyonight" alt="language rings" width="100%" />
+</p>
 
 ---
 
