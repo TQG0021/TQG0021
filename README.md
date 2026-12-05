@@ -35,7 +35,7 @@ I'm **TQG0021** — an independent developer, and not a particularly serious one
 
 I like the strange corners of AI. The most interesting work right now isn't in enterprise dashboards; it's in character consistency, voice synthesis, models with memory — the tech that grew up around anime culture. That's where I spend my curiosity.
 
-Day to day I work where **full-stack engineering** meets **applied AI**. LLMs, agents, and retrieval systems are tools I use, not things I read about.
+My work sits where **full-stack engineering** meets **applied AI**. LLMs, agents, and retrieval systems are tools I use, not things I read about.
 
 <br clear="right" />
 
@@ -43,7 +43,7 @@ Day to day I work where **full-stack engineering** meets **applied AI**. LLMs, a
 role:      independent developer
 focus:     full-stack · applied AI · product
 approach:  build → ship → iterate
-status:    always shipping
+status:    building
 mood:      curious, never solemn
 ```
 
@@ -53,7 +53,7 @@ mood:      curious, never solemn
 
 I'm drawn to anime culture the way I'm drawn to any scene that builds interesting tools — not as a fandom, but as an ecosystem.
 
-That community produced some of the most inventive applied AI of the last few years:
+That community moves faster on applied AI than almost anyone:
 
 | What | Why it's interesting |
 |---|---|
@@ -155,6 +155,8 @@ Open weights, weird use cases, absurd iteration speed. That's the part I like.
   <img height="80" src="https://cdn.jsdelivr.net/gh/TQG0021/TQG0021/assets/images/vscode.webp" alt="VS Code" />
 </p>
 
+<p align="center"><sub>languages and tools I've worked with — not all of them in production</sub></p>
+
 ---
 
 ## `05` — Currently
@@ -164,7 +166,7 @@ Open weights, weird use cases, absurd iteration speed. That's the part I like.
 - Agent workflows turning multi-step manual tasks into reliable automation
 - Full-stack development: zero to deployed
 - Cloud-native and DevOps: Docker / Kubernetes / AWS
-- Experimenting with character-consistent generation pipelines
+- Exploring character-consistent generation
 - Writing code every day to keep my edge
 
 <p align="center">
